@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DELUXE PUFFS — Catálogo Promocional | Curitiba, PR</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Cinzel (display/serif gold title) & Inter (clean UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0b0b0c',
+            surface: '#121215',
+            surfaceLight: '#1a1a1f',
+            gold: '#d4af37',
+            goldLight: '#f1d06e',
+            goldDark: '#9e7f1e',
+          },
+          fontFamily: {
+            display: ['Cinzel', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* Custom subtle gold metallic gradients & scrollbars */
+    body {
+      background-color: #0b0b0c;
+      color: #f4f4f5;
+      font-family: 'Inter', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .gold-text-gradient {
+      background: linear-gradient(135deg, #f1d06e 0%, #d4af37 45%, #b89022 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .gold-btn-gradient {
+      background: linear-gradient(135deg, #f1d06e 0%, #d4af37 55%, #b89022 100%);
+    }
+
+    .gold-border-glow {
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.55);
+    }
+
+    .gold-border-glow:hover {
+      border-color: rgba(241, 208, 110, 0.55);
+    }
+
+    /* Hide scrollbar for horizontal filter pills on mobile */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Smooth drawer & toast animations */
+    @keyframes slideUp {
+      from {
+        transform: translateY(100%);
+        opacity: 0.7;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+    .animate-slide-up {
+      animation: slideUp 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: scale(0.96);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+    .animate-fade-in {
+      animation: fadeIn 0.22s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold/30 selection:text-goldLight">
+
+  <!-- Top Promotional Banner -->
+  <div class="w-full bg-gradient-to-r from-[#1c1608] via-[#2b220a] to-[#1c1608] border-b border-gold/30 px-4 py-2.5 text-center">
+    <p class="text-[11px] sm:text-xs font-medium tracking-wide text-goldLight flex items-center justify-center gap-2 flex-wrap">
+      <svg class="w-3.5 h-3.5 shrink-0 text-gold" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+      </svg>
+      <span>
+        <strong class="font-bold uppercase tracking-wider text-goldLight">DESCONTO EXCLUSIVO:</strong>
+        Divulgue nossa loja no story ou indique um amigo e ganhe desconto na próxima compra
+      </span>
+    </p>
+  </div>
+
+  <!-- Header -->
+  <header class="w-full max-w-5xl mx-auto px-4 pt-8 pb-5 text-center">
+    <!-- Minimal Inline Gold Emblem SVG -->
+    <div class="mx-auto mb-3 w-14 h-14 rounded-full border border-gold/50 bg-[#121215] flex items-center justify-center shadow-[0_0_25px_rgba(212,175,55,0.18)]">
+      <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="goldGrad" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#f1d06e" />
+            <stop offset="50%" stop-color="#d4af37" />
+            <stop offset="100%" stop-color="#9e7f1e" />
+          </linearGradient>
+        </defs>
+        <path d="M12 2.5C13 4.2 10.6 5.2 11.8 7" stroke="url(#goldGrad)" stroke-width="1.5" stroke-linecap="round" />
+        <path d="M14.8 3.8C15.5 5 13.7 5.8 14.5 7.2" stroke="url(#goldGrad)" stroke-width="1.2" stroke-linecap="round" />
+        <rect x="7.5" y="9" width="9" height="12" rx="2.5" stroke="url(#goldGrad)" stroke-width="1.6" />
+        <path d="M7.5 13.2H16.5" stroke="url(#goldGrad)" stroke-width="1.2" />
+        <rect x="11.2" y="15.4" width="1.6" height="3" rx="0.8" fill="url(#goldGrad)" />
+      </svg>
+    </div>
+
+    <h1 class="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-[0.14em] gold-text-gradient uppercase">
+      DELUXE PUFFS
+    </h1>
+    <p class="mt-2 text-[11px] sm:text-xs font-medium tracking-[0.28em] text-zinc-400 uppercase">
+      Catálogo Promocional &bull; Curitiba
+    </p>
+    <div class="mt-3 inline-flex items-center gap-1.5 rounded-full border border-gold/30 bg-gold/10 px-3.5 py-1 text-[11px] font-semibold text-goldLight">
+      <span>R$ 15,00 OFF JÁ APLICADO EM TODOS OS MODELOS</span>
+    </div>
+  </header>
+
+  <!-- Search & Brand Filter Bar -->
+  <section class="w-full max-w-5xl mx-auto px-4 pb-6 sticky top-0 z-30 bg-obsidian/90 backdrop-blur-md pt-3 border-b border-white/5">
+    <!-- Search Input -->
+    <div class="relative mb-3.5">
+      <svg class="w-4 h-4 text-gold/70 absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+      </svg>
+      <input
+        id="searchInput"
+        type="text"
+        placeholder="Buscar modelo ou sabor (ex: Grape Ice, Ignite, Kiwi)..."
+        class="w-full rounded-xl bg-surface border border-gold/25 pl-11 pr-10 py-3 text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-goldLight/70 focus:ring-1 focus:ring-gold/40 transition-all"
+      />
+      <button
+        id="clearSearchBtn"
+        type="button"
+        aria-label="Limpar busca"
+        class="hidden absolute right-3 top-1/2 -translate-y-1/2 p-1.5 text-zinc-400 hover:text-goldLight transition-colors"
+      >
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Brand Filter Pills -->
+    <div id="filterPills" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+      <!-- Populated dynamically via JS -->
+    </div>
+  </section>
+
+  <!-- Main Catalog Grid -->
+  <main class="w-full max-w-5xl mx-auto px-4 py-6 flex-1 pb-28">
+    <div id="catalogGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+      <!-- Product cards rendered dynamically via JS -->
+    </div>
+
+    <!-- Empty State -->
+    <div id="emptyState" class="hidden py-16 text-center">
+      <div class="w-12 h-12 mx-auto mb-3 rounded-full border border-gold/30 bg-surface flex items-center justify-center text-gold/70">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 9.75l4.5 4.5m0-4.5l-4.5 4.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+      </div>
+      <h3 class="text-base font-semibold text-zinc-200">Nenhum produto encontrado</h3>
+      <p class="text-sm text-zinc-500 mt-1">Tente buscar outro sabor ou selecione &ldquo;Todos&rdquo;.</p>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="w-full border-t border-gold/20 bg-[#08080a] py-8 px-4 text-center pb-28">
+    <p class="font-display text-lg tracking-[0.18em] gold-text-gradient font-bold">DELUXE PUFFS</p>
+    <p class="text-xs text-zinc-400 mt-2">Atendimento e pedidos em <strong class="text-zinc-200">Curitiba, PR</strong></p>
+    <div class="mt-3 inline-flex items-center gap-2 rounded-full border border-gold/30 bg-surface px-4 py-2 text-sm font-medium text-goldLight">
+      <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+      </svg>
+      <span>WhatsApp: (41) 99874-2762</span>
+    </div>
+    <p class="text-[11px] text-zinc-600 mt-4">&copy; 2026 DELUXE PUFFS &bull; Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- Floating Bottom Cart Bar -->
+  <div id="floatingCartBar" class="hidden fixed bottom-0 left-0 right-0 z-40 px-4 pb-4 pt-2 bg-gradient-to-t from-obsidian via-obsidian/95 to-transparent pointer-events-none">
+    <div class="max-w-5xl mx-auto pointer-events-auto">
+      <button
+        id="openCartBtn"
+        type="button"
+        class="w-full rounded-2xl gold-btn-gradient text-obsidian px-5 py-3.5 shadow-[0_10px_30px_rgba(212,175,55,0.28)] flex items-center justify-between transition-transform active:scale-[0.985]"
+      >
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-obsidian/90 text-goldLight flex items-center justify-center font-bold text-sm" id="floatingCount">
+            0
+          </div>
+          <div class="text-left">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-obsidian/80 leading-tight">Ver Sacola</p>
+            <p id="floatingSavingsHint" class="text-[11px] font-semibold text-obsidian/90 hidden"></p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <span id="floatingTotal" class="text-lg font-extrabold tracking-tight">R$ 0,00</span>
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+          </svg>
+        </div>
+      </button>
+    </div>
+  </div>
+
+  <!-- Cart Drawer Modal -->
+  <div id="cartDrawerBackdrop" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-end sm:items-center justify-center">
+    <div class="animate-slide-up w-full sm:max-w-lg max-h-[90vh] bg-[#101013] border-t sm:border border-gold/35 rounded-t-3xl sm:rounded-3xl flex flex-col overflow-hidden shadow-2xl">
+      <!-- Drawer Header -->
+      <div class="px-5 py-4 border-b border-gold/20 flex items-center justify-between">
+        <div>
+          <h2 class="font-display text-lg font-bold tracking-wider gold-text-gradient">SUA SACOLA</h2>
+          <p class="text-xs text-zinc-400">Combo 2+ aplicado automaticamente por modelo</p>
+        </div>
+        <button
+          id="closeCartBtn"
+          type="button"
+          aria-label="Fechar sacola"
+          class="p-2 rounded-xl bg-surfaceLight text-zinc-300 hover:text-goldLight border border-white/10 transition-colors"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Drawer Items List -->
+      <div id="cartItemsContainer" class="flex-1 overflow-y-auto px-5 py-4 space-y-3">
+        <!-- Populated dynamically via JS -->
+      </div>
+
+      <!-- Drawer Summary & Actions -->
+      <div class="px-5 py-4 bg-[#0b0b0d] border-t border-gold/20 space-y-3">
+        <div id="cartSavingsBanner" class="hidden rounded-xl bg-emerald-950/60 border border-emerald-500/35 px-3.5 py-2 flex items-center justify-between text-xs text-emerald-300">
+          <span class="font-medium flex items-center gap-1.5">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+            Economia no combo (2+ do mesmo modelo):
+          </span>
+          <strong id="cartSavingsAmount" class="font-bold">R$ 0,00</strong>
+        </div>
+
+        <div class="flex items-center justify-between">
+          <span class="text-sm text-zinc-400 font-medium">Total do pedido</span>
+          <span id="cartTotalAmount" class="text-2xl font-extrabold gold-text-gradient">R$ 0,00</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5 pt-1">
+          <button
+            id="copyOrderBtn"
+            type="button"
+            class="rounded-xl border border-gold/50 bg-surfaceLight hover:bg-gold/15 text-goldLight py-3 px-4 text-sm font-semibold flex items-center justify-center gap-2 transition-colors active:scale-[0.98]"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+            Copiar Pedido
+          </button>
+          <button
+            id="finalizeOrderBtn"
+            type="button"
+            class="rounded-xl gold-btn-gradient text-obsidian py-3 px-4 text-sm font-bold flex items-center justify-center gap-2 shadow-lg transition-transform active:scale-[0.98]"
+          >
+            Finalizar Pedido
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Order Summary / Ready-to-send Modal -->
+  <div id="summaryModalBackdrop" class="hidden fixed inset-0 z-[60] bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="animate-fade-in w-full max-w-md bg-[#121215] border border-gold/40 rounded-3xl overflow-hidden shadow-2xl">
+      <div class="px-5 py-4 border-b border-gold/20 flex items-center justify-between">
+        <div>
+          <h3 class="font-display text-lg font-bold gold-text-gradient tracking-wider">PEDIDO PRONTO</h3>
+          <p class="text-xs text-zinc-400">Envie a mensagem abaixo para nosso WhatsApp</p>
+        </div>
+        <button
+          id="closeSummaryBtn"
+          type="button"
+          aria-label="Fechar resumo"
+          class="p-2 rounded-xl bg-surfaceLight text-zinc-300 hover:text-goldLight border border-white/10"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-5 space-y-4">
+        <div class="rounded-2xl bg-obsidian border border-gold/25 p-3.5 text-center">
+          <p class="text-[11px] uppercase tracking-wider text-zinc-400">WhatsApp &bull; Curitiba, PR</p>
+          <p class="text-xl font-bold text-goldLight mt-0.5 select-all">(41) 99874-2762</p>
+        </div>
+
+        <div>
+          <label for="orderSummaryText" class="block text-xs font-medium text-zinc-400 mb-1.5">
+            Mensagem pronta para enviar:
+          </label>
+          <textarea
+            id="orderSummaryText"
+            readonly
+            rows="9"
+            class="w-full rounded-xl bg-obsidian border border-gold/25 p-3 text-xs text-zinc-200 leading-relaxed focus:outline-none select-all resize-none"
+          ></textarea>
+        </div>
+
+        <button
+          id="copyFromSummaryBtn"
+          type="button"
+          class="w-full rounded-xl gold-btn-gradient text-obsidian py-3 text-sm font-bold flex items-center justify-center gap-2 active:scale-[0.98] transition-transform"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+          </svg>
+          Copiar Mensagem
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed top-5 left-1/2 -translate-x-1/2 z-[70] rounded-full bg-[#1a1a1f] border border-gold/50 px-5 py-2.5 text-xs font-semibold text-goldLight shadow-[0_8px_25px_rgba(0,0,0,0.7)] flex items-center gap-2 whitespace-nowrap">
+    <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+    </svg>
+    <span id="toastMessage">Ação realizada com sucesso</span>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. PRODUCT CATALOG DATA (Exact models, flavors, and R$ 15,00 discount)
+    // =========================================================================
+    const PRODUCTS = [
+      {
+        id: 'nikbar-10k',
+        brand: 'Nikbar',
+        name: 'NIKBAR 10.000 PUFFS',
+        puffs: '10.000 PUFFS',
+        unitPrice: 74.90,
+        comboPrice: 69.90,
+        flavors: [
+          'Grape Ice',
+          'Menthol',
+          'Straw Kiwi',
+          'Strawberry Ice',
+          'Watermelon Ice',
+        ],
+      },
+      {
+        id: 'elfbar-30k',
+        brand: 'Elfbar',
+        name: 'ELFBAR 30.000 PUFFS',
+        puffs: '30.000 PUFFS',
+        unitPrice: 99.90,
+        comboPrice: 94.90,
+        flavors: [
+          'Açaí Banana Ice',
+          'Bubbaloo Tutti Frutti',
+          'Dragon Strawnana',
+        ],
+      },
+      {
+        id: 'ignite-v155',
+        brand: 'Ignite',
+        name: 'IGNITE V155 ULTRA SLIM',
+        puffs: '15.000 PUFFS',
+        unitPrice: 99.90,
+        comboPrice: 94.90,
+        flavors: [
+          'Grape Ice',
+          'Straw Kiwi',
+        ],
+      },
+      {
+        id: 'ignite-v400-ice',
+        brand: 'Ignite',
+        name: 'IGNITE V400 ICE',
+        puffs: '40.000 PUFFS',
+        unitPrice: 124.90,
+        comboPrice: 119.90,
+        flavors: [
+          'Cola',
+          'Sakura Grape',
+          'Strawberry',
+        ],
+      },
+      {
+        id: 'ignite-v400mix-slim',
+        brand: 'Ignite',
+        name: 'IGNITE V400MIX SLIM',
+        puffs: '40.000 PUFFS',
+        unitPrice: 134.90,
+        comboPrice: 129.90,
+        flavors: [
+          'Pineapple x Passion Kiwi',
+          'Kiwi Passion Guava x Strawberry',
+          'Pineapple x Coconut',
+          'Straw Grape x Kiwi Watermelon',
+        ],
+      },
+      {
+        id: 'blacksheep-40k',
+        brand: 'Blacksheep',
+        name: 'BLACKSHEEP 40.000 PUFFS',
+        puffs: '40.000 PUFFS',
+        unitPrice: 129.90,
+        comboPrice: 124.90,
+        flavors: [
+          'Passion Fruit x Watermelon Strawberry',
+          'Straw Kiwi x Fresh Mint',
+          'Straw Kiwi x Cola Lime',
+        ],
+      },
+    ];
+
+    const BRANDS = ['Todos', 'Nikbar', 'Elfbar', 'Ignite', 'Blacksheep'];
+
+    // =========================================================================
+    // 2. APPLICATION STATE
+    // =========================================================================
+    let selectedBrand = 'Todos';
+    let searchQuery = '';
+    // Keeps track of the currently selected flavor pill for each product card
+    const selectedFlavorByProduct = {};
+    PRODUCTS.forEach((p) => {
+      selectedFlavorByProduct[p.id] = p.flavors[0];
+    });
+    // Cart items: array of { productId, flavor, qty }
+    let cart = [];
+
+    // =========================================================================
+    // 3. HELPERS
+    // =========================================================================
+    const formatBRL = (value) =>
+      value.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+
+    const getProductById = (id) => PRODUCTS.find((p) => p.id === id);
+
+    let toastTimer = null;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const msgEl = document.getElementById('toastMessage');
+      msgEl.textContent = message;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2400);
+    }
+
+    /**
+     * Copies text reliably inside iFrames/mobile browsers using execCommand fallback.
+     */
+    function copyTextToClipboard(text) {
+      try {
+        const temp = document.createElement('textarea');
+        temp.value = text;
+        temp.setAttribute('readonly', '');
+        temp.style.position = 'fixed';
+        temp.style.top = '-9999px';
+        document.body.appendChild(temp);
+        temp.select();
+        temp.setSelectionRange(0, temp.value.length);
+        const copied = document.execCommand('copy');
+        document.body.removeChild(temp);
+        if (copied) {
+          showToast('Pedido copiado com sucesso!');
+        } else {
+          showToast('Selecione o texto no resumo para copiar.');
+        }
+      } catch (err) {
+        console.error('Erro ao copiar texto:', err);
+        showToast('Erro ao copiar. Tente pelo resumo do pedido.');
+      }
+    }
+
+    /**
+     * Calculates totals applying automatic 2+ combo pricing per product model.
+     */
+    function computeCartTotals() {
+      const qtyByProduct = {};
+      let totalItems = 0;
+
+      cart.forEach((item) => {
+        qtyByProduct[item.productId] = (qtyByProduct[item.productId] || 0) + item.qty;
+        totalItems += item.qty;
+      });
+
+      let totalPrice = 0;
+      let totalSavings = 0;
+
+      const detailedItems = cart.map((item) => {
+        const product = getProductById(item.productId);
+        const modelTotalQty = qtyByProduct[item.productId] || 0;
+        const isCombo = modelTotalQty >= 2;
+        const appliedPrice = isCombo ? product.comboPrice : product.unitPrice;
+        const lineTotal = appliedPrice * item.qty;
+        const lineSavings = isCombo ? (product.unitPrice - product.comboPrice) * item.qty : 0;
+
+        totalPrice += lineTotal;
+        totalSavings += lineSavings;
+
+        return {
+          ...item,
+          product,
+          isCombo,
+          appliedPrice,
+          lineTotal,
+          lineSavings,
+          modelTotalQty,
+        };
+      });
+
+      return {
+        detailedItems,
+        totalItems,
+        totalPrice,
+        totalSavings,
+        qtyByProduct,
+      };
+    }
+
+    /**
+     * Builds the formatted WhatsApp order summary message in Portuguese.
+     */
+    function buildOrderSummaryText() {
+      const { detailedItems, totalPrice, totalSavings } = computeCartTotals();
+      if (detailedItems.length === 0) return '';
+
+      let lines = [
+        'Olá, *DELUXE PUFFS*! Quero fazer o seguinte pedido:',
+        '',
+      ];
+
+      detailedItems.forEach((entry) => {
+        const comboTag = entry.isCombo ? ' _(Combo 2+ aplicado)_' : '';
+        lines.push(
+          `• *${entry.qty}x ${entry.product.name}* (${entry.flavor}) — ${formatBRL(entry.appliedPrice)} un.${comboTag}`
+        );
+      });
+
+      lines.push('');
+      if (totalSavings > 0) {
+        lines.push(`*Economia no combo:* ${formatBRL(totalSavings)}`);
+      }
+      lines.push(`*Total do pedido:* ${formatBRL(totalPrice)}`);
+      lines.push('');
+      lines.push('Entrega/Retirada em Curitiba, PR.');
+      lines.push('WhatsApp: (41) 99874-2762');
+
+      return lines.join('\n');
+    }
+
+    // =========================================================================
+    // 4. RENDER FUNCTIONS
+    // =========================================================================
+    function renderFilterPills() {
+      const container = document.getElementById('filterPills');
+      container.innerHTML = '';
+
+      BRANDS.forEach((brand) => {
+        const isActive = brand === selectedBrand;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = brand;
+        btn.className = isActive
+          ? 'shrink-0 rounded-full px-4 py-1.5 text-xs font-bold tracking-wide gold-btn-gradient text-obsidian shadow-[0_0_15px_rgba(212,175,55,0.25)] transition-all'
+          : 'shrink-0 rounded-full px-4 py-1.5 text-xs font-medium tracking-wide bg-surface border border-gold/25 text-zinc-300 hover:border-goldLight/60 hover:text-goldLight transition-all';
+        btn.addEventListener('click', () => {
+          selectedBrand = brand;
+          renderFilterPills();
+          renderCatalog();
+        });
+        container.appendChild(btn);
+      });
+    }
+
+    function renderCatalog() {
+      const grid = document.getElementById('catalogGrid');
+      const emptyState = document.getElementById('emptyState');
+      const query = searchQuery.trim().toLowerCase();
+
+      const filtered = PRODUCTS.filter((product) => {
+        const matchesBrand = selectedBrand === 'Todos' || product.brand === selectedBrand;
+        if (!matchesBrand) return false;
+        if (!query) return true;
+        const inName = product.name.toLowerCase().includes(query) || product.puffs.toLowerCase().includes(query);
+        const inFlavors = product.flavors.some((f) => f.toLowerCase().includes(query));
+        return inName || inFlavors;
+      });
+
+      grid.innerHTML = '';
+
+      if (filtered.length === 0) {
+        emptyState.classList.remove('hidden');
+        return;
+      }
+      emptyState.classList.add('hidden');
+
+      filtered.forEach((product) => {
+        const currentFlavor = selectedFlavorByProduct[product.id];
+        const card = document.createElement('article');
+        card.className =
+          'rounded-2xl bg-surface gold-border-glow p-5 flex flex-col justify-between transition-all duration-200';
+
+        // Top row: Brand & Puffs badge
+        const headerHtml = `
+          <div>
+            <div class="flex items-start justify-between gap-2 mb-2">
+              <span class="inline-block rounded-full border border-gold/30 bg-gold/10 px-2.5 py-0.5 text-[10px] font-bold tracking-widest text-goldLight uppercase">
+                ${product.brand}
+              </span>
+              <span class="text-[11px] font-semibold tracking-wider text-zinc-400 uppercase">
+                ${product.puffs}
+              </span>
+            </div>
+
+            <h2 class="font-display text-lg sm:text-xl font-bold tracking-wide text-zinc-100 leading-snug">
+              ${product.name}
+            </h2>
+
+            <!-- Pricing Panel -->
+            <div class="mt-3.5 rounded-xl bg-obsidian/80 border border-gold/20 p-3 flex items-center justify-between gap-3">
+              <div>
+                <p class="text-[10px] uppercase tracking-wider text-zinc-400">Unitário</p>
+                <p class="text-xl font-extrabold text-zinc-100">${formatBRL(product.unitPrice)}</p>
+              </div>
+              <div class="h-8 w-px bg-gold/20"></div>
+              <div class="text-right">
+                <p class="text-[10px] uppercase tracking-wider text-goldLight font-semibold">Combo 2+ unidades</p>
+                <p class="text-lg font-extrabold gold-text-gradient">${formatBRL(product.comboPrice)} <span class="text-[11px] font-medium text-goldLight/80">cada</span></p>
+              </div>
+            </div>
+
+            <!-- Flavor Selector -->
+            <div class="mt-4">
+              <p class="text-[11px] font-semibold uppercase tracking-wider text-zinc-400 mb-2">
+                Selecione o sabor:
+              </p>
+              <div class="flex flex-wrap gap-2" data-flavor-group="${product.id}">
+                ${product.flavors
+                  .map((flavor) => {
+                    const active = flavor === currentFlavor;
+                    const cls = active
+                      ? 'bg-gold/20 border-goldLight text-goldLight font-semibold'
+                      : 'bg-surfaceLight border-white/10 text-zinc-300 hover:border-gold/45 hover:text-zinc-100';
+                    return `<button type="button" data-product-id="${product.id}" data-flavor="${flavor}" class="flavor-pill rounded-full border px-3 py-1.5 text-xs transition-all active:scale-95 ${cls}">${flavor}</button>`;
+                  })
+                  .join('')}
+              </div>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            data-add-id="${product.id}"
+            class="add-to-cart-btn mt-5 w-full rounded-xl gold-btn-gradient text-obsidian py-3 px-4 text-sm font-bold flex items-center justify-center gap-2 shadow-[0_6px_18px_rgba(212,175,55,0.2)] hover:brightness-105 active:scale-[0.985] transition-all"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+            </svg>
+            Adicionar ao Pedido
+          </button>
+        `;
+
+        card.innerHTML = headerHtml;
+        grid.appendChild(card);
+      });
+
+      // Bind flavor pill clicks
+      grid.querySelectorAll('.flavor-pill').forEach((pill) => {
+        pill.addEventListener('click', () => {
+          const pId = pill.getAttribute('data-product-id');
+          const flavor = pill.getAttribute('data-flavor');
+          selectedFlavorByProduct[pId] = flavor;
+          renderCatalog();
+        });
+      });
+
+      // Bind Add to Cart buttons
+      grid.querySelectorAll('.add-to-cart-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const pId = btn.getAttribute('data-add-id');
+          const flavor = selectedFlavorByProduct[pId];
+          addToCart(pId, flavor);
+        });
+      });
+    }
+
+    function addToCart(productId, flavor) {
+      const existing = cart.find((item) => item.productId === productId && item.flavor === flavor);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ productId, flavor, qty: 1 });
+      }
+      updateCartUI();
+      const product = getProductById(productId);
+      showToast(`Adicionado: ${product.name} (${flavor})`);
+    }
+
+    function updateItemQty(productId, flavor, delta) {
+      const idx = cart.findIndex((item) => item.productId === productId && item.flavor === flavor);
+      if (idx === -1) return;
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) {
+        cart.splice(idx, 1);
+      }
+      updateCartUI();
+      if (cart.length === 0) {
+        closeCartDrawer();
+      }
+    }
+
+    function updateCartUI() {
+      const { detailedItems, totalItems, totalPrice, totalSavings } = computeCartTotals();
+
+      // Floating bottom bar
+      const floatingBar = document.getElementById('floatingCartBar');
+      const floatingCount = document.getElementById('floatingCount');
+      const floatingTotal = document.getElementById('floatingTotal');
+      const floatingSavingsHint = document.getElementById('floatingSavingsHint');
+
+      if (totalItems > 0) {
+        floatingBar.classList.remove('hidden');
+        floatingCount.textContent = totalItems;
+        floatingTotal.textContent = formatBRL(totalPrice);
+        if (totalSavings > 0) {
+          floatingSavingsHint.textContent = `Economia de ${formatBRL(totalSavings)} no combo`;
+          floatingSavingsHint.classList.remove('hidden');
+        } else {
+          floatingSavingsHint.classList.add('hidden');
+        }
+      } else {
+        floatingBar.classList.add('hidden');
+      }
+
+      // Cart Drawer contents
+      const container = document.getElementById('cartItemsContainer');
+      const totalEl = document.getElementById('cartTotalAmount');
+      const savingsBanner = document.getElementById('cartSavingsBanner');
+      const savingsAmount = document.getElementById('cartSavingsAmount');
+
+      totalEl.textContent = formatBRL(totalPrice);
+
+      if (totalSavings > 0) {
+        savingsBanner.classList.remove('hidden');
+        savingsAmount.textContent = formatBRL(totalSavings);
+      } else {
+        savingsBanner.classList.add('hidden');
+      }
+
+      if (detailedItems.length === 0) {
+        container.innerHTML =
+          '<p class="text-center text-sm text-zinc-500 py-8">Sua sacola está vazia.</p>';
+        return;
+      }
+
+      container.innerHTML = detailedItems
+        .map((entry) => {
+          const comboBadge = entry.isCombo
+            ? '<span class="inline-flex items-center rounded-md bg-emerald-950/70 border border-emerald-500/40 px-1.5 py-0.5 text-[10px] font-semibold text-emerald-300 ml-1.5">Combo 2+</span>'
+            : '';
+          const safeFlavor = entry.flavor.replace(/"/g, '&quot;');
+          return `
+            <div class="rounded-2xl bg-surface border border-gold/20 p-3.5 flex items-center justify-between gap-3">
+              <div class="min-w-0 flex-1">
+                <p class="text-xs font-bold text-zinc-100 truncate">${entry.product.name}${comboBadge}</p>
+                <p class="text-[11px] text-goldLight/90 truncate mt-0.5">${entry.flavor}</p>
+                <p class="text-xs font-semibold text-zinc-300 mt-1.5">
+                  ${formatBRL(entry.appliedPrice)} un. &bull;
+                  <span class="text-goldLight">${formatBRL(entry.lineTotal)}</span>
+                </p>
+              </div>
+              <div class="flex items-center gap-2 shrink-0 bg-obsidian rounded-xl border border-gold/25 p-1">
+                <button
+                  type="button"
+                  data-qty-action="dec"
+                  data-product-id="${entry.productId}"
+                  data-flavor="${safeFlavor}"
+                  aria-label="Remover uma unidade"
+                  class="w-7 h-7 rounded-lg bg-surfaceLight text-zinc-200 hover:text-goldLight flex items-center justify-center font-bold transition-colors"
+                >−</button>
+                <span class="w-5 text-center text-xs font-bold text-zinc-100">${entry.qty}</span>
+                <button
+                  type="button"
+                  data-qty-action="inc"
+                  data-product-id="${entry.productId}"
+                  data-flavor="${safeFlavor}"
+                  aria-label="Adicionar uma unidade"
+                  class="w-7 h-7 rounded-lg bg-surfaceLight text-zinc-200 hover:text-goldLight flex items-center justify-center font-bold transition-colors"
+                >+</button>
+              </div>
+            </div>
+          `;
+        })
+        .join('');
+
+      container.querySelectorAll('[data-qty-action]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const pId = btn.getAttribute('data-product-id');
+          const flavor = btn.getAttribute('data-flavor');
+          const action = btn.getAttribute('data-qty-action');
+          updateItemQty(pId, flavor, action === 'inc' ? 1 : -1);
+        });
+      });
+    }
+
+    // =========================================================================
+    // 5. MODAL / DRAWER CONTROLS
+    // =========================================================================
+    const cartBackdrop = document.getElementById('cartDrawerBackdrop');
+    const summaryBackdrop = document.getElementById('summaryModalBackdrop');
+
+    function openCartDrawer() {
+      updateCartUI();
+      cartBackdrop.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeCartDrawer() {
+      cartBackdrop.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function openSummaryModal() {
+      const text = buildOrderSummaryText();
+      if (!text) return;
+      document.getElementById('orderSummaryText').value = text;
+      summaryBackdrop.classList.remove('hidden');
+    }
+
+    function closeSummaryModal() {
+      summaryBackdrop.classList.add('hidden');
+    }
+
+    // =========================================================================
+    // 6. INITIALIZATION & EVENT LISTENERS
+    // =========================================================================
+    document.addEventListener('DOMContentLoaded', () => {
+      renderFilterPills();
+      renderCatalog();
+      updateCartUI();
+
+      // Search input events
+      const searchInput = document.getElementById('searchInput');
+      const clearSearchBtn = document.getElementById('clearSearchBtn');
+
+      searchInput.addEventListener('input', (e) => {
+        searchQuery = e.target.value;
+        clearSearchBtn.classList.toggle('hidden', !searchQuery);
+        renderCatalog();
+      });
+
+      clearSearchBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        searchQuery = '';
+        clearSearchBtn.classList.add('hidden');
+        renderCatalog();
+        searchInput.focus();
+      });
+
+      // Drawer & modal buttons
+      document.getElementById('openCartBtn').addEventListener('click', openCartDrawer);
+      document.getElementById('closeCartBtn').addEventListener('click', closeCartDrawer);
+      cartBackdrop.addEventListener('click', (e) => {
+        if (e.target === cartBackdrop) closeCartDrawer();
+      });
+
+      document.getElementById('copyOrderBtn').addEventListener('click', () => {
+        const text = buildOrderSummaryText();
+        if (text) copyTextToClipboard(text);
+      });
+
+      document.getElementById('finalizeOrderBtn').addEventListener('click', openSummaryModal);
+      document.getElementById('closeSummaryBtn').addEventListener('click', closeSummaryModal);
+      summaryBackdrop.addEventListener('click', (e) => {
+        if (e.target === summaryBackdrop) closeSummaryModal();
+      });
+
+      document.getElementById('copyFromSummaryBtn').addEventListener('click', () => {
+        const text = document.getElementById('orderSummaryText').value;
+        if (text) copyTextToClipboard(text);
+      });
+    });
+  </script>
+</body>
+</html>
